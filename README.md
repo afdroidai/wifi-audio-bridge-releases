@@ -42,6 +42,8 @@ there. It works between Windows, Linux and Android, in any direction. Free, with
 | **Android** 8 or newer | [App](https://wifiaudiobridge.anavan.co.ke/download/android) | Open it on the phone, and allow installs from your browser when Android asks |
 | **Ubuntu** 22.04 or newer, **Kali** | [Package](https://wifiaudiobridge.anavan.co.ke/download/linux) | Follow the [steps below](#linux-step-by-step) |
 
+On every system, accept the terms once to start.
+
 ### Linux, step by step
 
 1. [Download the package](https://wifiaudiobridge.anavan.co.ke/download/linux) with your browser. It is saved in
@@ -54,7 +56,7 @@ there. It works between Windows, Linux and Android, in any direction. Free, with
    sudo apt install ./wifi-audio-bridge_*_amd64.deb
    ```
 
-3. Open **WiFi Audio Bridge** from the applications menu, or run `wifi-audio-bridge`. Accept the terms once to start.
+3. Open **WiFi Audio Bridge** from the applications menu, or run `wifi-audio-bridge`.
 4. Only if you use the `ufw` firewall, allow the app:
 
    ```sh
