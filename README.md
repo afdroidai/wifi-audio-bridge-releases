@@ -7,6 +7,7 @@ there. It works between Windows, Linux and Android, in any direction. Free, with
 
 **[Website](https://wifiaudiobridge.anavan.co.ke)** ·
 **[Download](https://wifiaudiobridge.anavan.co.ke/download)** ·
+**[Changelog](CHANGELOG.md)** ·
 **[Report a bug](https://github.com/afdroidai/wifi-audio-bridge-releases/issues/new?template=bug.yml)** ·
 **[Sponsor](#support-the-project)**
 
