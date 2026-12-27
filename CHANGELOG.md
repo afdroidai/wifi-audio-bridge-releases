@@ -3,6 +3,25 @@
 What changed in each version of WiFi Audio Bridge, newest first. Get the newest one from the
 [download page](https://wifiaudiobridge.anavan.co.ke/download).
 
+## 1.7.4 (27 December 2026)
+
+Phones that send their sound now stay connected. Update your phone and your computer: the fix needs both.
+
+**Fixed**
+
+- **Phone to PC**: the music no longer stops after a few seconds when the Wi-Fi drops for a moment. It comes back by itself, without asking to share the screen again
+- **Android**: connecting is quicker, and sending continues with the screen off or the app closed
+- **Android**: volume up no longer lets a muted phone play for a moment
+- **Windows**: received sound goes to your real speaker instead of the virtual one
+
+**New**
+
+- **Android**: a notification shows which devices are playing, with a Stop button. If notifications are off, the Send page helps you turn them on
+- **Android**: on newer phones, the whole screen is already selected when Android asks what to share
+- **Windows and Linux**: change the speaker while the sound is playing
+
+This release holds Windows 1.7.4, Linux 1.7.4 and Android 1.7.5.
+
 ## 1.7.2 (27 December 2026)
 
 A security update. We recommend it for every device.
