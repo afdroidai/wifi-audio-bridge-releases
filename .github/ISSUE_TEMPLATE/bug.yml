@@ -1,0 +1,28 @@
+name: Report a bug
+description: Something doesn't work as it should
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Reports are public. Please leave out passwords, pairing codes and personal details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you press, what did you expect, and what happened instead? You can paste screenshots here.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Shown in Settings
+      placeholder: Windows 1.7.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Your device
+      placeholder: Windows 11, or Pixel 8 with Android 14
