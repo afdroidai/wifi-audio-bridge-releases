@@ -106,8 +106,7 @@ public, so leave out pairing codes and personal details.
 ## Support the project
 
 WiFi Audio Bridge is free, and contributions keep it going: regular updates, more devices and new features.
-**[Contribute any amount](https://paystack.shop/pay/wifi-audio-bridge)** with M-PESA, Airtel Money or a card. It is one-time and
-voluntary, and you pay on Paystack's secure page.
+**[Contribute any amount](https://paystack.shop/pay/wifi-audio-bridge)** with M-PESA, Airtel Money or a card.
 
 To become a sponsor, [say hello in an issue](https://github.com/afdroidai/wifi-audio-bridge-releases/issues/new?title=Sponsorship), without
 private contact or payment details, and we will take it from there. A star helps too.
