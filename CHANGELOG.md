@@ -3,6 +3,17 @@
 What changed in each version of WiFi Audio Bridge, newest first. Get the newest one from the
 [download page](https://wifiaudiobridge.anavan.co.ke/download).
 
+## 1.7.5 (28 December 2026)
+
+Fixes some Windows PCs that could not receive sound. Update your computers and phones. A device you have not updated yet still connects as before.
+
+**Fixed**
+
+- **Windows**: receiving no longer fails on some PCs with a message that another program is already using it
+- **Android and Linux**: they reach these PCs too
+
+This release holds Windows 1.7.5, Linux 1.7.5 and Android 1.7.6.
+
 ## 1.7.4 (27 December 2026)
 
 Phones that send their sound now stay connected. Update your phone and your computer: the fix needs both.

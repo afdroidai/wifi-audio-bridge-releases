@@ -99,6 +99,7 @@ share them.
 | The Android update won't install | Uninstall the old version once if it is older than 1.7.0 |
 | The other device isn't listed | Turn off VPNs. In Windows, set the network to **Private**. On Linux, [allow it in the firewall](#linux-step-by-step) |
 | It says connected, but you hear nothing | On the PC that receives, choose your speaker under **Audio device** |
+| A PC can't receive: another program is already using it | Update the app on that PC |
 | The phone stops sending after a few seconds | Update the app on the phone and on the computer |
 | The sound drops out | Set the delay to **Stable**, or move closer to the router |
 | *"No active sound output"* on Windows | **Settings → Virtual speaker** |
